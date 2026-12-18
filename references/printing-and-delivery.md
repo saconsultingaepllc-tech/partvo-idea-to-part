@@ -1,6 +1,6 @@
 # Printing and delivery
 
-Partvo-managed printing, quotes, and orders are not live as of October 1, 2026. This reference covers printing with a local machine you can actually inspect. A Partvo CAD download is not a machine-ready file or a print order. Do not invent a Partvo quote, manufacturing option, order, or delivery date.
+Partvo-managed printing, quotes and orders are unavailable. [Verify live capabilities](https://app.partvo.com/api/v1/capabilities) before making plans. This reference covers printing with a local machine you can actually inspect. A Partvo CAD download is not a machine-ready file or a print order. Do not invent a Partvo quote, manufacturing option, order, or delivery date.
 
 Read [material-selection.md](material-selection.md) before material selection or substitution. Bind the actual grade and process to the approval; a material-family label alone is insufficient.
 
