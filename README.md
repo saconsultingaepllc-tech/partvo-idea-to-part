@@ -18,7 +18,9 @@ Read [the measurement guide](references/measurement-and-fit.md) for unequal diam
 
 ## Copy this brief and change the measurements
 
-> Make a rectangular plate for a noncritical indoor fixture, 90 mm long, 50 mm wide and 5 mm thick. Looking at the top with the long side horizontal, use the lower left corner as (0, 0). Four 4 mm through holes have centers at (10, 10), (80, 10), (10, 40) and (80, 40) mm. Keep the holes cylindrical. I need a STEP file for inspection and an STL for a test print. Check the 70 × 30 mm spacing first. I still need to measure screw clearance before printing.
+> Make a rectangular plate for a noncritical indoor fixture with overall width 90 mm, overall depth 50 mm and overall height 5 mm. Looking at the top with the long side horizontal, use the lower left corner as (0, 0). Four 4 mm through holes have centers at (10, 10), (80, 10), (10, 40) and (80, 40) mm. Keep the holes cylindrical. I need a STEP file for inspection and an STL for a test print. Check the 70 × 30 mm spacing first. I still need to measure screw clearance before printing.
+
+In [Studio](https://app.partvo.com/studio), paste this into **Your idea**, then open **Size settings**. Enter Width 90 mm, Depth 50 mm and Height 5 mm for this example. Pasting the brief alone leaves those fields unchanged. Check the concept size before selecting **Generate**, which can spend credits immediately.
 
 [Download the published sample](https://partvo.com/examples/agent-mounting-plate/example-files.zip) and run the following from the skill directory with the path to the ZIP. There is no need to unpack it.
 
